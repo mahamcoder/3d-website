@@ -11,8 +11,8 @@ export const AboutGP = () => {
       <section className="pt-48 pb-24 relative z-10">
         <div className="container mx-auto px-6 max-w-7xl">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }} className="max-w-5xl">
-            <h2 className="text-[10px] font-black tracking-[0.4em] text-gray-400 uppercase mb-8">Leadership Profile</h2>
-            <h1 className="text-6xl md:text-[8rem] font-black tracking-tighter mb-12 text-black uppercase leading-[0.9]">
+            <h2 className="text-[10px] font-sans font-black tracking-[0.4em] text-gray-400 uppercase mb-8">Leadership Profile</h2>
+            <h1 className="text-6xl md:text-[8rem] font-display tracking-tighter mb-12 text-black uppercase leading-[0.9]">
                The GP <br/><span className="text-transparent bg-clip-text bg-linear-to-r from-black via-gray-700 to-gray-400">Profile.</span>
             </h1>
           </motion.div>
@@ -35,8 +35,8 @@ export const AboutGP = () => {
                 <div className="w-64 h-64 bg-sapforce-accent rounded-full blur-[120px] opacity-10 absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"></div>
                 
                 <div className="absolute bottom-16 left-16 z-20">
-                  <h3 className="text-4xl md:text-5xl font-black text-black mb-2 tracking-tighter uppercase leading-none">MBA Foundation</h3>
-                  <p className="text-gray-500 font-black text-xs uppercase tracking-[0.3em]">Finance & Business Analytics • Global Scale</p>
+                  <h3 className="text-4xl md:text-5xl font-display text-black mb-2 tracking-tighter uppercase leading-none italic">MBA Foundation</h3>
+                  <p className="text-gray-500 font-sans font-black text-xs uppercase tracking-[0.3em]">Finance & Business Analytics • Global Scale</p>
                 </div>
              </motion.div>
           </div>
@@ -48,9 +48,9 @@ export const AboutGP = () => {
                   <div className="w-16 h-16 rounded-2xl bg-black flex items-center justify-center text-sapforce-accent shadow-xl">
                     <Navigation size={28} />
                   </div>
-                  <h2 className="text-4xl font-black text-black tracking-tighter uppercase whitespace-nowrap">Executive Overview</h2>
+                  <h2 className="text-4xl font-display text-black tracking-tighter uppercase whitespace-nowrap italic">Executive Overview</h2>
                 </div>
-                <p className="text-2xl text-gray-800 font-medium leading-relaxed mb-8">
+                <p className="text-2xl text-gray-800 font-sans font-medium leading-relaxed mb-8">
                   Bridging the gap between operational scale and algorithmic innovation. We bring unparalleled expertise in scaling global operations across multi-industry environments.
                 </p>
                 <div className="w-24 h-1 bg-sapforce-accent mb-8"></div>
@@ -66,9 +66,9 @@ export const AboutGP = () => {
                 transition={{ delay: 0.2, duration: 0.6 }}
                 className="glass-card glass-card-hover p-16 rounded-[3.5rem] relative overflow-hidden border-black/5"
               >
-                <h4 className="text-[10px] font-black tracking-[0.4em] text-gray-400 uppercase mb-8">The Philosophy</h4>
+                <h4 className="text-[10px] font-sans font-black tracking-[0.4em] text-gray-400 uppercase mb-8">The Philosophy</h4>
                 <div className="mb-12">
-                  <span className="text-5xl font-black text-black uppercase tracking-tighter leading-none">
+                  <span className="text-5xl font-display text-black uppercase tracking-tighter leading-none italic">
                     "Data-Driven, <br/><span className="text-gray-400">AI-Accelerated."</span>
                   </span>
                 </div>

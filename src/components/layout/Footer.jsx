@@ -14,11 +14,11 @@ export const Footer = () => {
               <div className="w-10 h-10 rounded-xl bg-sapforce-accent flex items-center justify-center transform group-hover:-rotate-12 transition-transform duration-500">
                 <span className="text-black font-black text-2xl leading-none italic">S</span>
               </div>
-              <span className="text-2xl font-black tracking-tighter">
+              <span className="text-2xl font-display tracking-tighter uppercase italic">
                 SAPFORCE
               </span>
             </Link>
-            <p className="text-gray-400 font-medium max-w-sm mb-12 leading-relaxed">
+            <p className="text-gray-400 font-sans max-w-sm mb-12 leading-relaxed">
               Institutional-grade multi-industry financial analysis and Agentic AI product innovation for global capital markets.
             </p>
             <div className="flex items-center gap-3">
@@ -29,7 +29,7 @@ export const Footer = () => {
           </div>
           
           <div>
-            <h4 className="text-[10px] font-black uppercase tracking-[0.3em] text-gray-500 mb-8">Platform</h4>
+            <h4 className="text-[10px] font-sans font-black uppercase tracking-[0.3em] text-gray-500 mb-8">Platform</h4>
             <ul className="flex flex-col gap-4">
               <FooterLink to="/analytics">Analytics Desk</FooterLink>
               <FooterLink to="/ai-lab">AI Lab</FooterLink>

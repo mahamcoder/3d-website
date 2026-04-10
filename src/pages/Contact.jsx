@@ -22,33 +22,33 @@ export const Contact = () => {
               <div className="relative z-10 mb-12">
                 <div className="inline-flex items-center gap-2 mb-6">
                   <span className="w-2.5 h-2.5 rounded-full bg-sapforce-accent animate-pulse shadow-[0_0_15px_rgba(217,255,67,0.8)]"></span>
-                  <span className="text-[10px] font-black text-black tracking-[0.4em] uppercase">SYSTEM ONLINE</span>
+                  <span className="text-[10px] font-sans font-black text-black tracking-[0.4em] uppercase">SYSTEM ONLINE</span>
                 </div>
-                <h2 className="text-4xl md:text-5xl font-black text-black mb-4 tracking-tighter uppercase leading-none">Initialize <br/>Consultation.</h2>
-                <p className="text-gray-500 font-medium text-lg">Targeted routing to quantitative specialists.</p>
+                <h2 className="text-4xl md:text-5xl font-display text-black mb-4 tracking-tighter uppercase leading-none italic">Initialize <br/>Consultation.</h2>
+                <p className="text-gray-500 font-sans font-medium text-lg">Targeted routing to quantitative specialists.</p>
               </div>
               
               <form className="relative z-10 space-y-8">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                   <div className="space-y-3">
-                    <label className="text-[10px] font-black text-gray-400 uppercase tracking-widest pl-2">Given Name</label>
-                    <input type="text" className="w-full bg-white/50 border border-black/5 rounded-3xl px-6 py-5 text-black placeholder:text-gray-300 focus:outline-none focus:border-black focus:bg-white transition-all shadow-sm" placeholder="John" />
+                    <label className="text-[10px] font-sans font-black text-gray-400 uppercase tracking-widest pl-2">Given Name</label>
+                    <input type="text" className="w-full bg-white/50 border border-black/5 rounded-3xl px-6 py-5 font-sans text-black placeholder:text-gray-300 focus:outline-none focus:border-black focus:bg-white transition-all shadow-sm" placeholder="John" />
                   </div>
                   <div className="space-y-3">
-                    <label className="text-[10px] font-black text-gray-400 uppercase tracking-widest pl-2">Surname</label>
-                    <input type="text" className="w-full bg-white/50 border border-black/5 rounded-3xl px-6 py-5 text-black placeholder:text-gray-300 focus:outline-none focus:border-black focus:bg-white transition-all shadow-sm" placeholder="Doe" />
+                    <label className="text-[10px] font-sans font-black text-gray-400 uppercase tracking-widest pl-2">Surname</label>
+                    <input type="text" className="w-full bg-white/50 border border-black/5 rounded-3xl px-6 py-5 font-sans text-black placeholder:text-gray-300 focus:outline-none focus:border-black focus:bg-white transition-all shadow-sm" placeholder="Doe" />
                   </div>
                 </div>
                 
                 <div className="space-y-3">
-                  <label className="text-[10px] font-black text-gray-400 uppercase tracking-widest pl-2">Institutional ID (Email)</label>
-                  <input type="email" className="w-full bg-white/50 border border-black/5 rounded-3xl px-6 py-5 text-black placeholder:text-gray-300 focus:outline-none focus:border-black focus:bg-white transition-all shadow-sm" placeholder="executive@firm.com" />
+                  <label className="text-[10px] font-sans font-black text-gray-400 uppercase tracking-widest pl-2">Institutional ID (Email)</label>
+                  <input type="email" className="w-full bg-white/50 border border-black/5 rounded-3xl px-6 py-5 font-sans text-black placeholder:text-gray-300 focus:outline-none focus:border-black focus:bg-white transition-all shadow-sm" placeholder="executive@firm.com" />
                 </div>
                 
                 <div className="space-y-3">
-                  <label className="text-[10px] font-black text-gray-400 uppercase tracking-widest pl-2">Primary Mandate Selection</label>
+                  <label className="text-[10px] font-sans font-black text-gray-400 uppercase tracking-widest pl-2">Primary Mandate Selection</label>
                   <div className="relative">
-                    <select className="w-full bg-white/50 border border-black/5 rounded-3xl px-6 py-5 text-black focus:outline-none focus:border-black focus:bg-white transition-all appearance-none cursor-pointer shadow-sm">
+                    <select className="w-full bg-white/50 border border-black/5 rounded-3xl px-6 py-5 font-sans text-black focus:outline-none focus:border-black focus:bg-white transition-all appearance-none cursor-pointer shadow-sm">
                       <option value="valuation">Multi-Industry Valuation Model</option>
                       <option value="training">Proprietary AI Sovereign Training</option>
                       <option value="api">High-Load API Integration</option>
@@ -72,8 +72,8 @@ export const Contact = () => {
           {/* Graphic / Info Side */}
           <div className="w-full relative">
             <motion.div initial={{ opacity: 0, x: 30 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.8 }} className="max-w-md">
-              <h3 className="text-[10px] font-black tracking-[0.4em] text-gray-400 uppercase mb-8">Next Steps</h3>
-              <h1 className="text-6xl md:text-8xl font-black tracking-tighter mb-12 text-black uppercase leading-[0.8]">
+              <h3 className="text-[10px] font-sans font-black tracking-[0.4em] text-gray-400 uppercase mb-8">Next Steps</h3>
+              <h1 className="text-6xl md:text-8xl font-display tracking-tighter mb-12 text-black uppercase leading-[0.8] italic">
                  Let's <br/><span className="text-gray-300">Architect.</span>
               </h1>
               
@@ -83,8 +83,8 @@ export const Contact = () => {
                     <CalendarDays size={28} />
                   </div>
                   <div>
-                    <h4 className="text-2xl font-black text-black mb-3 tracking-tighter uppercase leading-none">Direct Integration</h4>
-                    <p className="text-gray-500 font-medium leading-relaxed text-lg">Direct tunnel to our quantitative engineers. Anticipate an architecture blueprint response within 2 hours.</p>
+                    <h4 className="text-2xl font-display text-black mb-3 tracking-tighter uppercase leading-none italic">Direct Integration</h4>
+                    <p className="text-gray-500 font-sans font-medium leading-relaxed text-lg">Direct tunnel to our quantitative engineers. Anticipate an architecture blueprint response within 2 hours.</p>
                   </div>
                 </div>
 
@@ -95,9 +95,9 @@ export const Contact = () => {
                     <ShieldCheck size={28} />
                   </div>
                   <div>
-                    <h4 className="text-2xl font-black text-black mb-3 tracking-tighter uppercase leading-none">Client Sector</h4>
-                    <p className="text-gray-500 font-medium leading-relaxed mb-6 text-lg">SSO Authentication gateway for isolated proprietary models and dashboard analytics.</p>
-                    <button className="flex items-center gap-3 text-[10px] font-black uppercase tracking-widest text-black hover:tracking-[0.2em] transition-all group">
+                    <h4 className="text-2xl font-display text-black mb-3 tracking-tighter uppercase leading-none italic">Client Sector</h4>
+                    <p className="text-gray-500 font-sans font-medium leading-relaxed mb-6 text-lg">SSO Authentication gateway for isolated proprietary models and dashboard analytics.</p>
+                    <button className="flex items-center gap-3 text-[10px] font-sans font-black uppercase tracking-widest text-black hover:tracking-[0.2em] transition-all group">
                        Authenticate via SSO <ArrowRight size={16} className="text-sapforce-accent group-hover:translate-x-2 transition-transform" />
                     </button>
                   </div>

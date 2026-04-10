@@ -13,11 +13,11 @@ export const ProprietaryAlpha = () => {
           <div className="flex flex-col lg:flex-row items-center gap-20 text-black">
             <div className="lg:w-1/2">
               <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
-                <h2 className="text-[10px] font-black tracking-[0.5em] text-gray-400 uppercase mb-8">Engine: Alpha</h2>
-                <h1 className="text-6xl md:text-8xl font-black text-black uppercase tracking-tighter leading-none mb-10">
+                <h2 className="text-[10px] font-sans font-black tracking-[0.5em] text-gray-400 uppercase mb-8">Engine: Alpha</h2>
+                <h1 className="text-6xl md:text-8xl font-display text-black uppercase tracking-tighter leading-none mb-10 italic">
                   Proprietary <br/><span className="text-gray-300">Alpha.</span>
                 </h1>
-                <p className="text-2xl text-gray-800 font-medium leading-relaxed mb-10">
+                <p className="text-2xl text-gray-800 font-sans font-medium leading-relaxed mb-10">
                   Custom-trained LLMs and agentic models running exclusively on your unique investment thesis.
                 </p>
                 <div className="flex gap-4">
@@ -75,11 +75,11 @@ const AlphaFlowStep = ({ num, title, desc }) => (
     viewport={{ once: true }}
     className="glass-card glass-card-hover p-12 rounded-[3rem] text-black border-black/5"
   >
-    <div className="text-[10px] font-black tracking-widest text-gray-400 mb-8 uppercase">STEP {num} • SAPFORCE CORE</div>
+    <div className="text-[10px] font-sans font-black tracking-widest text-gray-400 mb-8 uppercase">STEP {num} • SAPFORCE CORE</div>
     <div className="w-12 h-12 rounded-2xl bg-sapforce-accent flex items-center justify-center text-black mb-10 shadow-sm">
       <ChevronRight size={24} />
     </div>
-    <h3 className="text-3xl font-black text-black uppercase tracking-tighter mb-4">{title}</h3>
-    <p className="text-gray-500 font-medium leading-relaxed text-lg">{desc}</p>
+    <h3 className="text-3xl font-display text-black uppercase tracking-tighter mb-4 italic">{title}</h3>
+    <p className="text-gray-500 font-sans font-medium leading-relaxed text-lg">{desc}</p>
   </motion.div>
 );

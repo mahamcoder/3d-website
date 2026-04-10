@@ -50,7 +50,7 @@ export const Navbar = () => {
                 <Link
                   key={link.path}
                   to={link.path}
-                  className="text-[11px] font-black uppercase tracking-[0.2em] text-gray-400 hover:text-black transition-colors whitespace-nowrap"
+                  className="text-[11px] font-black font-sans uppercase tracking-[0.2em] text-gray-400 hover:text-black transition-colors whitespace-nowrap"
                 >
                   {link.label}
                 </Link>

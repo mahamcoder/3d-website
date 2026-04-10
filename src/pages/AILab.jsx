@@ -43,11 +43,11 @@ export const AILab = () => {
                  <Terminal size={36} />
                </div>
             </motion.div>
-            <motion.h2 initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2 }} className="text-[10px] font-black tracking-[0.5em] text-gray-400 uppercase mb-8">Innovation Core</motion.h2>
-            <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.3 }} className="text-6xl md:text-8xl font-black text-black uppercase tracking-tighter leading-none mb-10">
+            <motion.h2 initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2 }} className="text-[10px] font-sans font-black tracking-[0.5em] text-gray-400 uppercase mb-8">Innovation Core</motion.h2>
+            <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.3 }} className="text-6xl md:text-8xl font-display text-black uppercase tracking-tighter leading-none mb-10 italic">
               The AI <br/>Laboratory.
             </motion.h1>
-            <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.5 }} className="text-2xl text-gray-500 font-medium leading-relaxed mb-0">
+            <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.5 }} className="text-2xl text-gray-500 font-sans font-medium leading-relaxed mb-0">
                Engineering autonomous agents that don't just process data—they reason through complex financial and logistical mandates.
             </motion.p>
           </div>
@@ -70,12 +70,12 @@ export const AILab = () => {
                   <div className="mb-10 w-16 h-16 rounded-2xl bg-white shadow-sm flex items-center justify-center text-black group-hover:bg-sapforce-accent transition-colors duration-500">
                     {React.cloneElement(product.icon, { size: 28 })}
                   </div>
-                  <h3 className="text-3xl font-black text-black tracking-tighter mb-6 uppercase leading-none">{product.title}</h3>
-                  <p className="text-gray-500 font-medium leading-relaxed mb-10 text-lg">{product.desc}</p>
+                  <h3 className="text-3xl font-display text-black tracking-tighter mb-6 uppercase leading-none italic">{product.title}</h3>
+                  <p className="text-gray-500 font-sans font-medium leading-relaxed mb-10 text-lg">{product.desc}</p>
                   
                   <div className="flex flex-wrap gap-2">
                     {product.features.map((feature, fIdx) => (
-                      <span key={fIdx} className="px-4 py-2 glass-card rounded-full text-[10px] font-black text-black uppercase tracking-widest border-black/5">{feature}</span>
+                      <span key={fIdx} className="px-4 py-2 glass-card rounded-full text-[10px] font-sans font-black text-black uppercase tracking-widest border-black/5">{feature}</span>
                     ))}
                   </div>
                 </div>

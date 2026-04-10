@@ -19,7 +19,7 @@ function IridescentKnot() {
 
   return (
     <Float speed={2} rotationIntensity={0.3} floatIntensity={1.5}>
-      <TorusKnot ref={meshRef} args={[1.5, 0.6, 256, 128, 2, 5]} scale={0.9}>
+      <TorusKnot ref={meshRef} args={[1.5, 0.6, 256, 128, 2, 5]} scale={1.0}>
         <MeshTransmissionMaterial
           backside
           backsideRoughness={0.1}

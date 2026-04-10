@@ -27,20 +27,21 @@ export const Home = () => {
               <span className="text-[10px] font-black uppercase tracking-[0.3em] text-black mb-3">Global Navigation Architecture</span>
             </div>
 
-            <h1 className="text-xl md:text-2xl xl:text-4xl font-black text-black leading-[0.95] tracking-tighter mb-2">
+            <h1 className="text-xl md:text-3xl xl:text-5xl font-black text-black leading-[0.95] tracking-tighter mb-3">
               Architecting Financial Clarity. Engineering the Future.
             </h1>
-            <p className="text-gray-400 mb-3">Institutional-grade multi-industry financial analysis and Agentic AI product innovation for global capital markets.</p>
+            <p className="text-gray-400 mb-3 text-base">Institutional-grade multi-industry financial analysis and Agentic AI product innovation for global capital markets.</p>
 
             <div className="flex gap-6">
               <Link to="/contact">
-                <Button variant="primary" icon={<ArrowRight size={18} />}>Get Started</Button>
+                <Button variant="primary" icon={<ArrowRight size={18} />}>Explore Financial Analytics</Button>
               </Link>
+              
             </div>
           </motion.div>
 
           {/* Right: 3D Element Container */}
-          <div className="relative h-full w-full min-h-[400px] lg:translate-x-[-20%] lg:translate-y-[-10%] lg:scale-110">
+          <div className="relative h-full w-full  lg:translate-x-[-25%] lg:translate-y-[-20%] lg:scale-110">
             <HeroScene />
           </div>
 
@@ -108,25 +109,25 @@ export const Home = () => {
       <section className="py-32 bg-sapforce-bg relative z-10 border-t border-black/5">
         <div className="container mx-auto px-6 max-w-7xl">
           <div className="max-w-3xl mb-24">
-            <h2 className="text-[10px] font-black tracking-[0.4em] text-gray-400 uppercase mb-6">Capabilities</h2>
-            <h3 className="text-4xl md:text-6xl font-black text-black mb-8 leading-[1.1] tracking-tighter">Precision engineered for global expansion.</h3>
-            <p className="text-xl text-gray-500 font-medium">Solving complex logistical and financial hurdles with sovereign AI and agentic automation.</p>
+            <h2 className="text-[10px] font-black tracking-[0.4em] text-gray-400 uppercase mb-6 font-sans">Capabilities</h2>
+            <h3 className="text-4xl md:text-7xl font-display text-black mb-8 leading-[0.9] tracking-tighter">Precision engineered for global expansion.</h3>
+            <p className="text-xl text-gray-500 font-medium font-sans">Solving complex logistical and financial hurdles with sovereign AI and agentic automation.</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <FeatureCard 
+            <FeatureCard
               icon={<BarChart3 className="text-black" size={24} />}
               title="Financial Analytics"
               desc="Valuation, Diligence, and Asset Management across energy and infrastructure."
               delay={0.1}
             />
-            <FeatureCard 
+            <FeatureCard
               icon={<TrendingUp className="text-black" size={24} />}
               title="Agentic AI"
               desc="Bespoke autonomous LLMs and high-end API infrastructure scaling."
               delay={0.2}
             />
-            <FeatureCard 
+            <FeatureCard
               icon={<Users className="text-black" size={24} />}
               title="Global Community"
               desc="Train unique investment models on your thesis for maximized ROI."
@@ -176,7 +177,7 @@ const FeatureCard = ({ icon, title, desc, delay }) => {
       </div>
       <h3 className="text-2xl font-black text-black mb-4 tracking-tighter uppercase">{title}</h3>
       <p className="text-gray-500 font-medium leading-relaxed mb-10">{desc}</p>
-      
+
       <div className="pt-4 border-t border-black/5 flex items-center text-[10px] font-black uppercase tracking-[0.2em] text-black group-hover:translate-x-2 transition-all cursor-pointer">
         View Specs <ArrowRight size={14} className="ml-2" />
       </div>
